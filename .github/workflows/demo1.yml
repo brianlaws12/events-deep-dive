@@ -3,7 +3,18 @@ on:
   pull_request:
     types: 
       - opened
+    branches:
+      - master
+      - 'dev-*' # dev-new dev-this-is-new
+      - 'features/*' # features/new  features/new/button
   workflow_dispatch:
+  push:
+    branches:
+      - master
+      - 'dev-*' # dev-new dev-this-is-new
+      - 'features/*' # features/new  features/new/button
+    paths-ignore:
+      - '.github/workflows/*'
 
 jobs:
   deploy:
