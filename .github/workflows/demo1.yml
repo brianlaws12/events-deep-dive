@@ -3,7 +3,7 @@ on:
   pull request:
     types: 
       - opened
-  workflow_dispatched:
+  workflow_dispatch:
 
 jobs:
   deploy:
