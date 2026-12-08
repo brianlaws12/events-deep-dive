@@ -7,6 +7,7 @@ on:
       - master
       - 'dev-*' # dev-new dev-this-is-new
       - 'features/*' # features/new  features/new/button
+      - 'test/*' # test/new test/new/button
   workflow_dispatch:
   push:
     branches:
