@@ -1,9 +1,9 @@
 name: Events Demo 1
 on: 
   pull_request:
-    types: 
+    types: # these are called activity types
       - opened
-    branches:
+    branches: # this is an example of an event filter
       - master
       - 'dev-*' # dev-new dev-this-is-new
       - 'features/*' # features/new  features/new/button
